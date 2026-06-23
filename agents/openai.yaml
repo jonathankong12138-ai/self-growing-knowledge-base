@@ -1,4 +1,4 @@
 interface:
   display_name: "Self-Growing Knowledge Base"
-  short_description: "让 Obsidian 知识库通过 review 和链接自生长"
-  default_prompt: "Use $self-growing-knowledge-base to review my Obsidian vault and grow it through Inbox review, MOC links, and atomic notes."
+  short_description: "让 Obsidian 知识库通过 review、链接和输出沉淀自生长"
+  default_prompt: "Use $self-growing-knowledge-base to review my Obsidian vault and grow it through Inbox review, MOC links, atomic notes, project reuse, and output archiving."
